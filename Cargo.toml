@@ -1,0 +1,53 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/orr-core",
+    "crates/orr-game-api",
+    "crates/orr-shader",
+    "crates/orr-platform",
+    "crates/orr-rhi",
+    "crates/orr-render",
+    "crates/orr-audio",
+    "crates/orr-ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+orr-core = { path = "crates/orr-core" }
+orr-game-api = { path = "crates/orr-game-api" }
+orr-shader = { path = "crates/orr-shader" }
+orr-platform = { path = "crates/orr-platform" }
+orr-rhi = { path = "crates/orr-rhi" }
+orr-render = { path = "crates/orr-render" }
+orr-audio = { path = "crates/orr-audio" }
+orr-ui = { path = "crates/orr-ui" }
+
+ash = "0.38"
+gpu-allocator = { version = "0.28", default-features = false, features = ["vulkan", "std"] }
+winit = "0.30.13"
+raw-window-handle = "0.6"
+glam = { version = "0.34", features = ["bytemuck"] }
+bytemuck = { version = "1", features = ["derive"] }
+egui = { version = "0.38", features = ["default_fonts"] }
+cpal = "0.18"
+rtrb = "0.4"
+libloading = "0.8"
+log = "0.4"
+env_logger = "0.11"
+anyhow = "1"
+thiserror = "2"
+png = "0.18"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+strip = "symbols"
+
+[profile.dev]
+opt-level = 1

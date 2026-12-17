@@ -1,0 +1,4 @@
+[package]
+name = "orr-game-api"
+version.workspace = true
+edition.workspace = true

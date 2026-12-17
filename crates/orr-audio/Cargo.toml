@@ -1,0 +1,11 @@
+[package]
+name = "orr-audio"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+log.workspace = true
+cpal.workspace = true
+rtrb.workspace = true
+orr-game-api.workspace = true
