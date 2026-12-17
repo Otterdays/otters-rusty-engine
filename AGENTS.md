@@ -91,4 +91,6 @@ See the reference game's `crates/orr-host/src/main.rs` for the complete integrat
 - [ ] `cargo check --workspace` is clean (no new warnings).
 - [ ] `cargo fmt --all` applied.
 - [ ] Docs updated if an invariant, layout or public API changed.
-- [ ] No game-specific content (arena sizes, "The Beetle", HUD strings) added here.
+- [ ] No new game-specific content (arena sizes, "The Beetle", HUD strings). Note:
+  `orr-render`/`orr-ui` still carry the reference game's pass list and HUD; they are
+  generalized as the next games demand it.
